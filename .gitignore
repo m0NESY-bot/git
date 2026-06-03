@@ -1,0 +1,7 @@
+# SSH keys
+.ssh/
+
+# Temp files
+*.log
+*.tmp
+*.swp
